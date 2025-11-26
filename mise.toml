@@ -2,7 +2,7 @@
 "cargo:cargo-llvm-cov" = "0.6.13"
 
 [env]
-MAINNET_CONTRACT_ID = "CCXUCI36ZMUPHAQENQURA4R6QMXA7F4KYWUGNFLQ7ADJ5YEMPJV7PNPL"
+MAINNET_CONTRACT_ID = "CBWUSO5XZICR4FPKAQ4YDIYNZ2T26QMKUHWOSMPMWTXHFP3SJTAXGNCK"
 TESTNET_CONTRACT_ID = "CD73V4BQO6HHZU5KKJ4D22JO6MHZP3CQXDTIBD4S3PVCDXDY45RCAO4U"
 MIN_COVERAGE = "90"
 
@@ -30,7 +30,7 @@ run = "stellar contract deploy --network testnet --source blend-test-net --wasm 
 [tasks.deploy-mainnet]
 description = "Deploy contract to mainnet"
 depends = ["build-mainnet"]
-run = "stellar contract deploy --network mainnet --source blend-mainnet --wasm target/wasm32-unknown-unknown/release/etherfuse_yield_oracle.optimized.wasm --fee 500"
+run = "stellar contract deploy --network mainnet --source blend-mainnet --wasm target/wasm32-unknown-unknown/release/etherfuse_yield_oracle.optimized.wasm --fee 100000"
 
 # Update tasks
 [tasks.update-testnet]

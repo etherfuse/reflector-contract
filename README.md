@@ -30,17 +30,17 @@ Check the standard for general info and public consumer interface documentation.
 2. CETES (CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV)
 3. TESOURO (CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS)
 
-- Testnet was configured like so
+- Mainnet was configured like so
 
 ```sh
-stellar contract invoke --id $TESTNET_CONTRACT_ID -- config --config '{"admin":"GBH62ESUWAJGVIDWMQTIJ4T24IWIGMYM2LGGVCBZGAZY7EYHDYMMA7HX", "base_asset":{"Other":"USD"}, "decimals": 14, "fx_oracle_address
-": "CCSSOHTBL3LEWUCBBEB5NJFC2OKFRC74OWEIJIZLRJBGAAU4VMU5NV4W", "max_yield_deviation_percent": 1, "period": 86400000, "resolution": 300000}'
+stellar contract invoke --id $MAINNET_CONTRACT_ID --fee 100000 -- config --config '{"admin":"GDH3FRHOOWXYXEASH43N2VOVFOPJSVJF3EQFSLBLJYFPHOUAF4N4AETH", "base_asset":{"Other":"USD"}, "decimals": 14,"fx_oracle_address
+": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC", "max_yield_deviation_percent": 5, "period": 86400000, "resolution": 300000}'
 ```
 
 - Afterwards, assets were added with matching FX symbols like so:
 
 ```sh
-stellar contract invoke --id $TESTNET_CONTRACT_ID -- add_assets --fxs '["USD","MXN"]' --assets '[{"Stellar":"CCUGMX7HX6CH6T4XNPALQ7HCVU37RLUNHAYNSAIALTPFHFQVIRIHALBC"},{"Stellar":"CC72F57YTPX76HAA64JQOEGHQAPSADQWSY5DWVBR66JINPFDLNCQYHIC"}]'
+stellar contract invoke --id $MAINNET_CONTRACT_ID -- add_assets --fxs '["USD","MXN","BRL"]' --assets '[{"Stellar":"CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR"},{"Stellar":"CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV"},{"Stellar":"CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS"}]'
 ```
 
 ### Testing methods
